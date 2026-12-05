@@ -1,0 +1,24 @@
+{
+  "simulator": "MuJoCo 4.1.0",
+  "integrator": "RK4 (500 Hz physics / 100 Hz telemetry)",
+  "ground_truth_params": {
+    "damping": 0.46,
+    "armature": 0.062,
+    "frictionloss": 0.21
+  },
+  "uncalibrated_urdf_params": {
+    "damping": 0.12,
+    "armature": 0.015,
+    "frictionloss": 0.03
+  },
+  "calibrated_sim_params": {
+    "damping": 0.46096,
+    "armature": 0.06068,
+    "frictionloss": 0.20583
+  },
+  "rmse_rad_before": 0.55794,
+  "rmse_rad_after": 0.00684,
+  "error_reduction_pct": 98.77,
+  "solver_evaluations": 239,
+  "converged": true
+}
