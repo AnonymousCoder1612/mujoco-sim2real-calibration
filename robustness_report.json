@@ -1,0 +1,35 @@
+{
+  "num_trials": 2,
+  "mean_rmse_reduction_pct": 98.75,
+  "all_converged": true,
+  "trials": [
+    {
+      "seed": 7,
+      "noise_std_rad": 0.003,
+      "rmse_before": 0.55812,
+      "rmse_after": 0.0055,
+      "reduction_pct": 99.01,
+      "calibrated_params": {
+        "damping": 0.46094,
+        "armature": 0.06069,
+        "frictionloss": 0.20585
+      },
+      "converged": true,
+      "nfev": 231
+    },
+    {
+      "seed": 42,
+      "noise_std_rad": 0.008,
+      "rmse_before": 0.55797,
+      "rmse_after": 0.00843,
+      "reduction_pct": 98.49,
+      "calibrated_params": {
+        "damping": 0.46096,
+        "armature": 0.0607,
+        "frictionloss": 0.20588
+      },
+      "converged": true,
+      "nfev": 235
+    }
+  ]
+}

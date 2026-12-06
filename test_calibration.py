@@ -1,4 +1,7 @@
 import numpy as np
+from importlib import import_module
+
+run_monte_carlo_sweep = import_module("verify_robustness").run_monte_carlo_sweep
 from calibrate_mujoco import (
     SimParams,
     calibrate_parameters,
@@ -41,3 +44,11 @@ def test_calibration_reduces_trajectory_rmse_by_over_90_percent():
     rmse_after = float(np.sqrt(np.mean((q_real - q_after) ** 2)))
 
     assert rmse_after < rmse_before * 0.10
+
+
+
+
+def test_monte_carlo_sweep_converges_across_noise_regimes():
+    summary = run_monte_carlo_sweep(seeds=(7, 42), noise_levels=(0.003, 0.008))
+    assert summary["all_converged"] is True
+    assert summary["mean_rmse_reduction_pct"] > 90.0
